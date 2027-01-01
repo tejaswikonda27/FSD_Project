@@ -1,12 +1,7 @@
 import { Routes, Route, Link, useParams } from 'react-router-dom'
 import Layout from './Layout.jsx'
 import Submit from './Submit.jsx'
-import FeedbackList from './FeedbackList.jsx'
-import FeedbackDetail from './FeedbackDetail.jsx'
 
-function Home() {
-  return <h1>Feedback Dashboard</h1>
-}
 
 
 export default function App() {
