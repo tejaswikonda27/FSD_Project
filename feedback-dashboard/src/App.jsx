@@ -1,6 +1,9 @@
 import { Routes, Route, Link, useParams } from 'react-router-dom'
 import Layout from './Layout.jsx'
 import Submit from './Submit.jsx'
+import Home from './home.jsx'
+import FeedbackList from './FeedbackList.jsx'
+import FeedbackDetail from './FeedbackDetail.jsx'
 
 
 
