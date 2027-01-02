@@ -1,0 +1,17 @@
+.fb-page { max-width: 640px; margin: 0 auto; }
+.fb-page h1 { font-size: 40px; color: #172554; margin: 16px 0 8px; }
+.fb-sub { color: #64748b; margin: 0 0 24px; }
+.fb-panel, .fb-list .card { background: #fff; border-radius: 20px; padding: 28px; box-shadow: 0 16px 40px rgba(30, 41, 59, 0.08); }
+.fb-panel { display: flex; flex-direction: column; gap: 10px; }
+.fb-panel label, .fb-label { font-weight: 600; margin-top: 8px; }
+.fb-panel input, .fb-panel textarea, .fb-search { font: inherit; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; resize: vertical; }
+.fb-search { width: 100%; box-sizing: border-box; margin: 12px 0 20px; }
+.fb-stars button { background: none; border: 0; padding: 0 4px; font-size: 36px; color: #e8a33d; cursor: pointer; }
+.fb-submit { font: inherit; font-weight: 600; background: #4f46e5; color: #fff; border: 0; border-radius: 8px; padding: 13px; margin-top: 12px; cursor: pointer; }
+.fb-submit:hover { background: #3730a3; }
+.fb-error { color: #b91c1c; margin: 0; }
+.fb-thanks { color: #166534; margin: 0; }
+.fb-list { display: grid; gap: 16px; }
+.fb-list .card h3 { margin: 0; color: #172554; }
+.fb-page a { color: #4f46e5; font-weight: 600; }
+.fb-page :focus-visible { outline: 3px solid #a5b4fc; outline-offset: 2px; }
